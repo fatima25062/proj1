@@ -6,3 +6,7 @@ if __name__ == "__main__":
 
 def farewell(name: str) -> str:
 	return f"Goodbye {name}!"
+
+def multyply(a: float, b: float) -> float:
+	return a * b
+
